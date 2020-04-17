@@ -1,44 +1,56 @@
 ## Wood
-![image](https://i.imgur.com/ShqFZGe.png)
+![image](https://i.imgur.com/c9A2pmr.png)
 
 ## Stone
-![image](https://i.imgur.com/KUE8fQP.png)
+![image](https://i.imgur.com/oIz8DLl.png)
 
 ## Iron
-![image](https://i.imgur.com/xHPALii.png)
+![image](https://i.imgur.com/ur8vXaZ.png)
 
 ## Gold
-![image](https://i.imgur.com/Q4QtyDp.png)
+![image](https://i.imgur.com/YFi4wJk.png)
 
 ## Diamond
-![image](https://i.imgur.com/ggEqLLS.png)
+![image](https://i.imgur.com/R142Dgn.png)
+
+## Bone
+![image](https://i.imgur.com/LMjnlZB.png)
+
+## Coal
+![image](https://i.imgur.com/WRFOjQM.png)
 
 ## Emerald
-![image](https://i.imgur.com/UDzwt5F.png)
-
-## Obsidian
-![image](https://i.imgur.com/x96BjIc.png)
-
-## Quartz
-![image](https://i.imgur.com/W7Z1Zhl.png)
-
-## Lapis
-![image](https://i.imgur.com/qw8ZppS.png)
-
-## Fiery
-![image](https://i.imgur.com/aWRRw4Y.png)
-
-## Prismarine
-![image](https://i.imgur.com/etDQI00.png)
+![image](https://i.imgur.com/ax24dmw.png)
 
 ## Ender
-![image](https://i.imgur.com/YR1En9g.png)
+![image](https://i.imgur.com/qQSdHd4.png)
 
-## Slime
-![image](https://i.imgur.com/ZtP9dRe.png)
+## Fiery
+![image](https://i.imgur.com/EdEqASa.png)
 
 ## Glowstone
-![image](https://i.imgur.com/OCtMGkb.png)
+![image](https://i.imgur.com/7kDOfFq.png)
+
+## Lapis
+![image](https://i.imgur.com/lqj16Ap.png)
 
 ## Nether
-![image](https://i.imgur.com/K7ZWDEB.png)
+![image](https://i.imgur.com/zL8fvHM.png)
+
+## Obsidian
+![image](https://i.imgur.com/5G5gyUJ.png)
+
+## Paper
+![image](https://i.imgur.com/Edc6ya0.png)
+
+## Prismarine
+![image](https://i.imgur.com/y4HKPOK.png)
+
+## Quartz
+![image](https://i.imgur.com/f1VZE3Q.png)
+
+## Redstone
+![image](https://i.imgur.com/1iPzEAM.png)
+
+## Slime
+![image](https://i.imgur.com/IgSfoOf.png)
